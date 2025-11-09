@@ -34,3 +34,73 @@ telnet x.x.x.x 13 - daytime port
 
 ### DHCP
 Dynamic Host Configuration Protocol
+DCHP relies on UDP 
+Server listens on port 67 and client sends from UDP port 68
+
+#### DHCP follows 4 steps
+### DORA
+    1. Discover
+    2. Offer
+    3. Request
+    4. Acknowledge
+
+![alt text](image-2.png)
+
+1. Client broadcastsa a DHCPDISCOVER message seeking the local DHCP server if one exists.
+2. The server responds with a DHCPOFFER message with an IP address available for the client to accept.
+3. The client respnds with a DHCPREQUEST message to indicate that it has accepted the offered IP.
+4. The server responds with a DHCPACK message to confirm that the offered IP address is now assigned to this client.
+
+### ARP: Bridging Layer 3 Addressing to Layer 2 Addressing
+
+Layer 2 data link layer:
+Ethernet IEEE 802.3
+WIFI IEEE 802.11
+
+Address Resolution Protocol - find the MAC address of another device on the Ethernet.
+
+destination MAC in ARP request:
+ff:ff:ff:ff:ff:ff
+
+ARP Request ARP reply
+
+### ICMP Internet Control Message Protocol
+#### Two most popular commands
+
+```bash
+ ping 
+ tracert
+ ```
+
+ ### Network Address Translation (NAT)
+Only requires 1 external IP address for multiple devices. 
+
+### DNS Domain Name System
+
+DNS = Layer 7 application layer
+* A record = the A record maps a hostname to one or more IPv4 addresses
+
+### FTP File Transfer Protocol
+
+
+
+
+### SMTP Simple Mail Transfer Protocol
+to send email
+port 25
+### POP3 Post Office Protocol version 3
+
+to retreive email 
+port 110
+
+### IMAP synchronizing e-mail
+port 143
+telnet 
+
+### TLS Transport Layer Security
+
+TLS ensures that no one can read or modify exhanged data.
+HTTPS SMTPS POP3S, IMAPS
+
+first step for every server or client:
+obtain a signed TLS certificate. Server administrator creates a Certificate Signing Request (CSR) and submits it to a Certificate Authority (CA). The CA verifies the CSR and issues a digital certificate. Once the signed certificate is received, it can be used to identify the server or the client to others. Similar to recognizing stamps from authorities in the real world.
